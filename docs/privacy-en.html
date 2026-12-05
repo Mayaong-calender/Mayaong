@@ -40,7 +40,7 @@
   <p>This feature is off by default. It works only after you register an OAuth client file created in <b>your own Google Cloud project</b> and connect a Google account. Authorization happens only between your PC and Google; it does not go through any developer server or developer credentials.</p>
   <h3>Permissions requested</h3>
   <ul>
-    <li><code>https://www.googleapis.com/auth/calendar.app.created</code> — create, update and delete only the “Mayaong” calendar that the App creates, and the events in it. The App cannot read or modify your other calendars or events.</li>
+    <li><code>https://www.googleapis.com/auth/calendar.app.created</code> — see, create, update and delete only the “Mayaong” calendar that the App creates, and the events in it. The App cannot read or modify your other calendars or events.</li>
     <li><code>openid</code>, <code>email</code> — used only to show which account is connected in the App’s settings.</li>
   </ul>
   <h3>Data sent to Google</h3>
@@ -52,7 +52,8 @@
   <ul>
     <li>The client file you register and the OAuth tokens received when you connect are stored <b>only on your PC</b>, encrypted with Windows data protection (DPAPI). They are excluded from backup files, cloud folder sync and logs.</li>
     <li>Your account email is stored only on your PC to show the connection status.</li>
-    <li>The App does not read events from Google Calendar (one-way sync: Mayaong → Google).</li>
+    <li>By default (one-way sync: Mayaong → Google), the App does not read events from Google Calendar.</li>
+    <li>Only if you choose <b>two-way sync</b> in the settings, the App reads the <b>title and date/time</b> of changed events in the “Mayaong” calendar and applies them to the Mayaong data on your PC. Sync bookkeeping (Google’s change-sync token and the list of sent events) is stored only on your PC. Other calendars are never read.</li>
     <li>Data received from Google APIs is not transferred to the Developer or any third party, is not sold, is not used for advertising, and is not used to develop, improve or train generalized AI or machine learning models.</li>
   </ul>
   <h3>Disconnecting and deletion</h3>
