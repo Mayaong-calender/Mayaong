@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>상세 안내 — Mayaong Google 캘린더 연동</title>
+<meta name="description" content="Mayaong Google 캘린더 연동의 한 방향·양방향 동기화, 동기화 대상과 제한, 인증 파일 교체와 연결 해제, 자주 묻는 질문과 오류 해결을 안내해요.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="./"><img src="logo.svg" alt="">Mayaong</a>
+  <nav><a href="./">연동 가이드</a><a href="guide.html" aria-current="page">상세 안내</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a></nav>
+</header>
+
+<section>
+  <h1>Google 캘린더 연동 상세 안내</h1>
+  <p class="lead">처음 연결하는 방법은 <a href="./">연동 가이드</a>에 있어요. 이 페이지는 연결한 뒤에 쓰는 기능과 문제 해결을 모았어요.</p>
+  <ol class="toc">
+    <li><a href="#mode">한 방향·양방향 동기화</a></li>
+    <li><a href="#target">동기화 대상과 제한 사항</a></li>
+    <li><a href="#scope">접근 권한과 보내는 내용</a></li>
+    <li><a href="#manage">인증 파일 교체와 연결 해제</a></li>
+    <li><a href="#alt">개인 모드를 쓸 수 없을 때</a></li>
+    <li><a href="#faq">자주 묻는 질문과 오류 해결</a></li>
+  </ol>
+</section>
+
+<section id="mode">
+  <h2>한 방향·양방향 동기화</h2>
+  <p><b>설정 → 백업 및 동기화 → Google 캘린더 연동</b>의 <b>동기화 방향</b>에서 골라요.</p>
+  <figure><img src="img/app-4-mode.png" alt="동기화 방향과 보낼 일정 고르기" width="359" height="504"><figcaption>동기화 방향과 보낼 일정을 고르는 곳이에요. (그림의 계정·프로젝트 이름은 예시예요)</figcaption></figure>
+  <table>
+    <tr><th>한 방향 (기본)</th><td>마야옹 일정을 Google 캘린더로 보내기만 해요. Google에서 고친 내용은 마야옹에 들어오지 않아요.</td></tr>
+    <tr><th>양방향</th><td>휴대폰이나 웹의 Google 캘린더에서 ‘Mayaong’ 캘린더 일정을 고치면 마야옹에도 반영돼요. 별도 서버 없이 내 PC의 마야옹이 Google과 직접 주고받아요.</td></tr>
+  </table>
+  <ul>
+    <li>마야옹에서 일정을 고치면 잠시 뒤 바뀐 것만 보내요. <b>지금 동기화</b>로 바로 맞출 수도 있어요.</li>
+    <li>양방향을 고르면 안내 창을 확인한 뒤 바로 한 번 맞추고, 그 뒤로는 켜 둔 동안 <b>5분마다</b>, 그리고 프로그램을 시작할 때 확인해요.</li>
+    <li>프로그램을 끈 동안 Google에서 고친 내용도 다음에 실행할 때 반영해요.</li>
+    <li>다시 <b>한 방향</b>을 고르면 Google에서 받아 오기만 멈춰요. 마야옹 자료와 Google 일정은 그대로예요.</li>
+  </ul>
+</section>
+
+<section id="target">
+  <h2>동기화 대상과 제한 사항</h2>
+  <p><b>보낼 일정</b>에서 작품 마감, 작업 단계, 일반 일정, 휴재, 날짜 있는 할 일 중에 골라요. 끈 종류는 Google 쪽에서만 지워요.</p>
+  <h3>양방향에서 Google 변경을 받아 오는 범위</h3>
+  <table>
+    <tr><th>일반 일정</th><td>추가·제목·날짜·시각·기간 수정·삭제를 모두 반영해요. Google에서 새로 만든 일정은 마야옹의 첫 번째 캘린더(보통 ‘개인’)로 들어와요.</td></tr>
+    <tr><th>작품 마감</th><td><b>날짜·시각만</b> 반영해요. 자동으로 정한 작업 단계는 함께 옮기고, 직접 고른 단계 날짜와 완료한 단계는 그대로 둬요.</td></tr>
+    <tr><th>작업 단계</th><td><b>날짜만</b> 반영해요. 완료한 단계는 바꾸지 않아요.</td></tr>
+    <tr><th>휴재, 할 일</th><td>받아 오지 않아요. Google에서 바꾸면 마야옹 내용으로 되돌려요.</td></tr>
+  </table>
+  <ul>
+    <li><b>바꿀 수 없는 내용</b>: 작품명, 회차, 완료 상태, 작업 실적, 컷 수, 정산, 지급일, 메모는 Google에서 바꿔도 마야옹 내용으로 되돌려요.</li>
+    <li><b>작품 일정 삭제</b>: Google에서 작품 마감·작업 단계·휴재를 지워도 마야옹 자료는 지우지 않고 Google에 다시 만들어요. 없애려면 마야옹에서 지우거나 <b>보낼 일정</b>에서 그 종류를 꺼요.</li>
+    <li><b>일반 일정 삭제</b>: 마야옹에서도 지워요. 지우기 전 자료는 저장 폴더의 <code>recovery</code> 폴더에 남아 <b>설정 → 백업 복원</b>으로 되돌릴 수 있어요. 한 번에 많이(10건 이상, 일반 일정의 30% 넘게) 지워지면 실수로 보고 Google에 되살려요.</li>
+    <li><b>양쪽에서 같은 일정을 고쳤을 때</b>: 다른 칸(예: 마야옹에서 날짜, Google에서 제목)이면 둘 다 살리고, 같은 칸이면 <b>마야옹 쪽</b>을 남겨요.</li>
+    <li><b>반복 일정</b>: Google에서 만든 반복 일정은 가져오지 않아요. 마야옹의 반복 일정은 하나씩 보내고, Google에서 그중 하나를 옮기면 그 하나만 반복에서 떼어 반영해요.</li>
+    <li><b>다른 캘린더</b>: ‘Mayaong’ 캘린더만 읽고 써요. 마야옹으로 가져오고 싶은 일정은 ‘Mayaong’ 캘린더에 만들어 주세요.</li>
+    <li><b>인터넷이 끊기거나 연결이 만료되면</b>: 마야옹 자료는 그대로 두고 상태만 알려요. 인터넷이 돌아오면 이어서 맞춰요.</li>
+  </ul>
+  <h3>여러 PC에서 쓸 때</h3>
+  <p>클라우드 폴더 동기화와 함께 써도 돼요. 각 PC에서 같은 인증 파일을 등록하고 같은 계정으로 연결하면 모든 PC가 같은 ‘Mayaong’ 캘린더를 써요. 다른 PC에서 지운 일정이나 그 PC에서만 끈 종류는 이 PC 자료에서 지우지 않아요.</p>
+</section>
+
+<section id="scope">
+  <h2>접근 권한과 보내는 내용</h2>
+  <table>
+    <tr><th><code>calendar.app.created</code></th><td>Mayaong이 만든 ‘Mayaong’ 캘린더와 그 일정만 만들고 고치고 지워요. 양방향일 때는 이 캘린더의 바뀐 일정만 읽어 와요. 다른 캘린더와 일정은 읽거나 고칠 수 없어요.</td></tr>
+    <tr><th><code>openid</code>, <code>email</code></th><td>설정 화면에 연결된 계정 이메일을 보여 줘요.</td></tr>
+  </table>
+  <p>보내는 내용은 고른 일정의 <b>제목, 날짜·시각, 완료 표시</b>뿐이에요. 양방향일 때 받아 오는 내용도 ‘Mayaong’ 캘린더 일정의 <b>제목, 날짜·시각</b>뿐이에요. 정산 금액, 가계부, 작업 시간, 메모는 보내지 않아요. 인증 파일과 연결 정보는 내 PC에만 암호화해서 보관해요. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 봐 주세요.</p>
+</section>
+
+<section id="manage">
+  <h2>인증 파일 교체와 연결 해제</h2>
+  <table>
+    <tr><th>연결 해제</th><td>이 PC의 연결 정보만 지워요. 마야옹 자료와 Google의 ‘Mayaong’ 캘린더는 그대로 남아요.</td></tr>
+    <tr><th>교체</th><td>다른 인증 파일로 바꿔요. 지금 연결이 해제되니 <b>Google 계정 연결</b>을 다시 눌러요.</td></tr>
+    <tr><th>등록 해제</th><td>이 PC에서 인증 파일과 연결 정보를 지워요. 일정은 지우지 않아요.</td></tr>
+  </table>
+  <ul>
+    <li>인증 파일과 연결 정보는 백업 파일과 클라우드 폴더 동기화에 들어가지 않아요. 다른 PC에서도 쓰려면 그 PC에서 다시 등록하고 연결해요.</li>
+    <li>권한을 완전히 취소하려면 <a href="https://myaccount.google.com/connections">Google 계정 → 타사 앱 및 서비스</a>에서 취소해요.</li>
+    <li>필요 없는 ‘Mayaong’ 캘린더는 Google 캘린더 설정에서 직접 지울 수 있어요.</li>
+  </ul>
+</section>
+
+<section id="alt">
+  <h2>개인 모드를 쓸 수 없을 때</h2>
+  <p>회사·학교 계정처럼 개인 모드가 보이지 않으면 ‘외부(External) + 테스트’ 방식으로 만들 수 있어요. 이 방식은 <b>7일마다 다시 연결</b>해야 하고, 연결할 때 ‘확인되지 않은 앱’ 안내가 나올 수 있어요.</p>
+  <ol>
+    <li><a href="https://console.cloud.google.com/projectcreate">새 프로젝트</a>를 만들고, <a href="./#s2">2단계</a>처럼 Google Calendar API를 켜요.</li>
+    <li><b>Google Auth Platform → 시작하기(Get started)</b>에서 앱 이름(예: Mayaong)과 지원 이메일을 넣고, 대상은 <b>외부(External)</b>를 골라 만들어요.</li>
+    <li><b>대상(Audience) → 테스트 사용자</b>에 캘린더를 연결할 내 Gmail 주소를 추가해요.</li>
+    <li><b>클라이언트(Clients) → 클라이언트 만들기</b>에서 유형을 <b>데스크톱 앱</b>으로 만들고 JSON을 내려받아요.</li>
+    <li><a href="./#s3">3단계</a>부터 똑같이 등록하고 연결해요. ‘확인되지 않은 앱’ 화면이 나오면 내가 만든 프로젝트인지 확인하고 계속해요.</li>
+  </ol>
+</section>
+
+<section id="faq">
+  <h2>자주 묻는 질문과 오류 해결</h2>
+  <h3>“‘웹 애플리케이션’용 인증 파일이에요”</h3>
+  <p>애플리케이션 유형을 <b>데스크톱 앱</b>으로 다시 만들어 받아 주세요. 서비스 계정 키 파일도 쓸 수 없어요.</p>
+  <h3>“JSON 형식이 아니에요” / “인증 파일 형식이 아니에요”</h3>
+  <p>Google Cloud에서 내려받은 파일을 그대로 골라 주세요. 내용을 고치거나 다른 파일과 합치면 안 돼요.</p>
+  <h3>“캘린더 권한을 허용해야 연결할 수 있어요”</h3>
+  <p>Google 화면에서 캘린더 항목의 체크를 빼고 넘어가면 나와요. <b>Google 계정 연결</b>을 다시 누르고 캘린더 항목을 체크해 주세요.</p>
+  <h3>“Google Calendar API를 ‘사용’으로 켜 주세요”</h3>
+  <p><a href="./#s2">2단계</a>에서 같은 프로젝트의 API를 켜고, 몇 분 뒤 <b>지금 동기화</b>를 눌러요.</p>
+  <h3>로그인 화면에서 접근이 막혀요(client_user_mismatch, access_denied)</h3>
+  <p>개인 모드는 프로젝트를 만든 계정만 연결할 수 있어요. 그 계정으로 다시 로그인해 주세요. ‘외부 + 테스트’ 방식이면 그 계정을 테스트 사용자에 추가했는지 확인해요.</p>
+  <h3>“등록한 인증 파일을 Google이 받아 주지 않아요”</h3>
+  <p>Google Cloud에서 클라이언트를 지웠거나 보안 비밀을 바꿨을 때 나와요. 새 데스크톱 앱 클라이언트를 만들어 JSON을 받고 <b>교체</b>해 주세요.</p>
+  <h3>“다시 연결 필요”가 나와요</h3>
+  <p><b>Google 계정 연결</b>을 다시 눌러요. ‘외부 + 테스트’ 방식은 7일마다, 개인 모드도 6개월 넘게 쓰지 않거나 권한을 취소하면 다시 연결해야 해요.</p>
+  <h3>JSON 파일을 잃어버렸어요</h3>
+  <p>보안 비밀은 다시 내려받을 수 없어요. 같은 프로젝트의 <b>Google Auth Platform → 클라이언트</b>에서 데스크톱 앱 클라이언트를 새로 만들어 받은 뒤 <b>교체</b>해요. 이미 등록한 PC는 그대로 써도 돼요.</p>
+  <h3>연결을 바꾸면 일정이 지워지나요?</h3>
+  <p>아니요. 교체·연결 해제·등록 해제를 해도 마야옹 자료와 Google 캘린더 일정은 지우지 않아요.</p>
+  <h3>Google에서 고친 작품 제목이 원래대로 돌아가요</h3>
+  <p>작품명·회차·완료 상태는 마야옹에서만 바꿀 수 있어요. 작품 마감·작업 단계는 Google에서 날짜·시각만 바꿀 수 있어요.</p>
+  <h3>Google에서 지운 마감 일정이 다시 생겨요</h3>
+  <p>작품 일정은 Google에서 지워도 다시 보내요. 마야옹에서 지우거나 <b>보낼 일정</b>에서 그 종류를 꺼 주세요.</p>
+  <h3>Google에서 만든 일정이 마야옹에 안 들어와요</h3>
+  <p>동기화 방향이 <b>양방향</b>인지, 일정을 <b>‘Mayaong’ 캘린더</b>에 만들었는지 확인해요. 다른 캘린더의 일정과 반복 일정은 가져오지 않아요. 바로 확인하려면 <b>지금 동기화</b>를 눌러요.</p>
+  <h3>Google에서 실수로 일반 일정을 지웠어요</h3>
+  <p>지우기 전 자료가 저장 폴더의 <code>recovery</code> 폴더에 남아요. <b>설정 → 백업 복원</b>에서 그 파일을 골라 되돌릴 수 있어요.</p>
+</section>
+
+<footer>
+  <p><a href="./">연동 가이드</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a> · <a href="https://github.com/Mayaong-calender/Mayaong/releases">모든 버전</a></p>
+  <p>© Mayaong</p>
+</footer>
+</div>
+</body>
+</html>
