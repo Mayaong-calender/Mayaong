@@ -13,6 +13,4 @@
 - [Google 캘린더 연동 준비 가이드](https://mayaong-calender.github.io/Mayaong/) — 내 Google Cloud 프로젝트에서 인증 파일을 만들어 등록하는 방법
 - [개인정보처리방침](https://mayaong-calender.github.io/Mayaong/privacy.html) · [이용약관](https://mayaong-calender.github.io/Mayaong/terms.html)
 
-## 문의
 
-mayaong.support@gmail.com
