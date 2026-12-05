@@ -1,0 +1,27 @@
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1f2433;--soft:#5b6275;--line:#e3e6ef;--acc:#4f5b93;--acc-bg:#eef0f8}
+@media (prefers-color-scheme:dark){:root{--bg:#15171d;--card:#1d2028;--ink:#e8eaf0;--soft:#a3a9b8;--line:#2d313c;--acc:#9aa6e0;--acc-bg:#262a38}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Pretendard","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:760px;margin:0 auto;padding:32px 16px 48px}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+header .logo{font-size:24px;font-weight:800;color:var(--acc);text-decoration:none}
+nav{display:flex;gap:14px;flex-wrap:wrap;margin-left:auto;font-size:15px}
+nav a{color:var(--soft);text-decoration:none}nav a:hover,nav a[aria-current]{color:var(--acc)}
+section,article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 22px;margin:0 0 16px}
+h1{font-size:26px;line-height:1.35;margin:0 0 8px}
+h2{font-size:19px;margin:0 0 10px}
+h3{font-size:16px;margin:18px 0 6px}
+p{margin:0 0 10px}ul,ol{margin:0 0 10px;padding-left:22px}li{margin:3px 0}
+a{color:var(--acc)}
+.lead{color:var(--soft)}
+.btn{display:inline-block;background:var(--acc);color:#fff;font-weight:700;padding:10px 18px;border-radius:10px;text-decoration:none;margin:6px 8px 4px 0}
+@media (prefers-color-scheme:dark){.btn{color:#15171d}}
+.btn.sub{background:var(--acc-bg);color:var(--acc)}
+.note{background:var(--acc-bg);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}
+th,td{border-top:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+th{color:var(--soft);font-weight:600;white-space:nowrap}
+code{font-family:Consolas,"Cascadia Mono","Courier New",monospace;background:var(--acc-bg);padding:1px 5px;border-radius:5px;font-size:14px}
+footer{color:var(--soft);font-size:14px;text-align:center;margin-top:24px}
+footer a{color:var(--soft)}
+.en{color:var(--soft);font-size:15px}
