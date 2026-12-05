@@ -1,7 +1,6 @@
 # Mayaong
 
-마감관리용 Windows 데스크톱 캘린더예요. 웹툰·외주 작업의 마감, 작업 단계, 정산, 작업 시간, 가계부를 한곳에서 관리해요. 자료는 내 PC에 저장되고, 회원가입이나 개발자 서버가 없어요.
-
+마감관리용 Windows 데스크톱 캘린더예요. 웹툰·외주 작업의 마감, 작업 단계, 정산, 작업 시간, 가계부를 한곳에서 관리해요. 
 ## 내려받기
 
 - [최신 버전 내려받기](https://github.com/Mayaong-calender/Mayaong/releases/latest) — `Mayaong-Setup-<버전>.exe`를 내려받아 실행하세요.
